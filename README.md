@@ -16,5 +16,6 @@ The scene features Earth, simplified continents, the Moon, lunar craters, and su
 - Vector-based star placement
 - SFML window rendering and event handling
 
+## Preview
 
 ![Earth in Space](EarthInSpace.png)
