@@ -1,0 +1,12 @@
+# CLion configuration
+.idea/
+
+# Build directories
+cmake-build-*/
+build/
+bin/
+
+# Compiled files
+*.exe
+*.obj
+*.o
